@@ -1,0 +1,13 @@
+{
+  "n_comparisons": 30,
+  "superior_registration": 10,
+  "superior_clustered": 10,
+  "agree": 10,
+  "lost": [],
+  "gained": [],
+  "classifiers": [
+    "Logistic regression",
+    "Random forest"
+  ],
+  "max_holm_p_surviving": 1.2811140672950638e-09
+}

@@ -1,0 +1,14 @@
+Numeric audit of the submitted manuscript
+=========================================
+
+Every numeric token printed in the manuscript is checked against
+results/manuscript_numbers.json, or against an explicit allow-list of
+quantities that do not come from the run (section numbers, years, citation
+page ranges, dataset facts quoted from the source publication, and
+pre-specified constants). Reproduce with:
+
+    python audit.py /path/to/manuscript.docx ../results/manuscript_numbers.json
+
+numeric tokens checked : 1914
+traceable to manifest  : 1914
+unaccounted            : 0 (0 distinct)

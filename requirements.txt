@@ -1,0 +1,21 @@
+# Pinned environment for analysis.ipynb
+# Written by the notebook from the live interpreter, so these versions are
+# necessarily the ones that produced the results in results/.
+# Python 3.13.18 (cpython)
+numpy==2.4.4
+pandas==2.3.3
+scikit-learn==1.8.0
+scipy==1.17.1
+matplotlib==3.10.8
+xgboost==3.4.1
+lightgbm==4.7.0
+catboost==1.2.10
+lifelines==0.30.3
+venn-abers==1.5.4
+
+# execution tooling, pinned so the notebook runs the same way everywhere
+jupyter-core==5.9.1
+jupyter-client==8.10.0
+ipykernel==7.4.0
+nbformat==5.11.1
+nbclient==0.11.0

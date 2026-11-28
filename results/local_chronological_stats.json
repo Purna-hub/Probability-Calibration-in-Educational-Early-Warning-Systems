@@ -1,0 +1,9 @@
+{
+  "calibrator": "Venn-Abers",
+  "prefix": "30%",
+  "ece": 0.0205,
+  "untreated": 0.0934,
+  "reduction": 0.0729,
+  "n_reducing": 12,
+  "n_total": 15
+}

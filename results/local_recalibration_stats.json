@@ -1,0 +1,19 @@
+{
+  "n_draws": 200,
+  "draws_retained": 200,
+  "presentations": 5,
+  "n_skips": 147,
+  "lowest_mean": {
+    "calibrator": "Platt",
+    "prefix": "30%",
+    "ece": 0.0257,
+    "sd": 0.0061
+  },
+  "prespecified": {
+    "calibrator": "Beta",
+    "prefix": "30%",
+    "ece": 0.0266,
+    "sd": 0.0069
+  },
+  "untreated": 0.10096666666666666
+}

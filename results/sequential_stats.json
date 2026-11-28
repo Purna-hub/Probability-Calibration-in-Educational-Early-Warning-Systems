@@ -1,0 +1,18 @@
+{
+  "n_pairs": 13,
+  "n_skipped": 9,
+  "prespecified": "Beta",
+  "n_improved_prespecified": 9,
+  "n_improved_oracle": 12,
+  "median_untreated": 0.0983,
+  "median_prespecified": 0.0469,
+  "median_oracle": 0.0446,
+  "median_auc": 0.742,
+  "min_train_n": 1711,
+  "max_train_n": 12250,
+  "median_train_n": 11586,
+  "leak_median_auc": 0.782,
+  "leak_median_ece": 0.0486,
+  "leak_auc_gain": 0.03700000000000003,
+  "leak_median_train_n": 17521
+}

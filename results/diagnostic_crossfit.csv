@@ -1,0 +1,7 @@
+Classifier,REL % of binned Brier (half A),Z (half A),p (half A),"p (half A, fmt)",Diagnostic decision,Test ECE untreated,Best test ECE,Best variant,Calibration helped,Decision correct
+Logistic regression,31.42,-3.3,0.001,0.0010,Calibrate,0.2092,0.0153,Beta,Yes,Yes
+Random forest,10.09,-6.52,0.0,<1e-10,Calibrate,0.0966,0.0191,Venn-Abers,Yes,Yes
+HistGradientBoosting,0.99,0.02,0.9811,0.9811,Leave as is,0.0109,0.0109,Uncalibrated,No,Yes
+XGBoost,1.84,-0.27,0.7839,0.7839,Leave as is,0.0133,0.0133,Uncalibrated,No,Yes
+LightGBM,1.08,0.79,0.427,0.4270,Leave as is,0.0119,0.0119,Uncalibrated,No,Yes
+CatBoost,0.58,-0.45,0.6522,0.6522,Leave as is,0.0153,0.0153,Uncalibrated,No,Yes

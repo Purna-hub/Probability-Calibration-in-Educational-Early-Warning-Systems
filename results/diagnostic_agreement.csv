@@ -1,0 +1,7 @@
+Classifier,Diagnostic decision,Calibrators superior on test (Holm),Calibration helped on test,Decision correct
+Logistic regression,Calibrate,5,Yes,Yes
+Random forest,Calibrate,5,Yes,Yes
+HistGradientBoosting,Leave as is,0,No,Yes
+XGBoost,Leave as is,0,No,Yes
+LightGBM,Leave as is,0,No,Yes
+CatBoost,Leave as is,0,No,Yes

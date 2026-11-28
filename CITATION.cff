@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the paper below."
+title: "Probability calibration in educational early-warning systems: assessing model-specific benefits and transferability across course presentations"
+abstract: "Analysis code for a study of when post-hoc probability calibration is justified in educational early-warning systems, using the Open University Learning Analytics Dataset under a landmark design."
+authors:
+  - family-names: "Munigadapa"
+    given-names: "Purnachary"
+    affiliation: "Department of Computer Science and Engineering, School of Engineering, Anurag University, Hyderabad, Telangana, India"
+    email: "purnachary.cse@anurag.edu.in"
+    orcid: "https://orcid.org/0000-0002-2449-0791"
+  - family-names: "Adilakshmi"
+    given-names: "T."
+    affiliation: "Department of Computer Science and Engineering, Vasavi College of Engineering, Hyderabad, Telangana, India"
+    email: "T_adilakshmi@vce.ac.in"
+    orcid: "https://orcid.org/0000-0002-8295-3029"
+license: MIT
+repository-code: "<<REPOSITORY URL>>"
+keywords:
+  - probability calibration
+  - learning analytics
+  - landmark analysis
+  - conformal prediction
+  - early-warning systems

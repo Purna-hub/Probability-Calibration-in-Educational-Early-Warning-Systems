@@ -1,0 +1,27 @@
+{
+  "n_presentations": 22,
+  "median_ece": 0.0461,
+  "iqr": [
+    0.038599999999999995,
+    0.069925
+  ],
+  "minmax": [
+    0.0219,
+    0.2503
+  ],
+  "n_above_005": 10,
+  "n_above_010": 4,
+  "n_ci_above_005": 6,
+  "median_auc": 0.7905,
+  "auc_range": [
+    0.572,
+    0.86
+  ],
+  "n_rejecting": 10,
+  "best_uncal": 1,
+  "n_calibrator_lower": 21,
+  "median_best_ece": 0.0392,
+  "median_students_unseen": 89.35,
+  "min_students_unseen": 51.5,
+  "total_students_in_fit": 2978
+}

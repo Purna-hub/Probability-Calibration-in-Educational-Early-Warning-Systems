@@ -1,0 +1,14 @@
+check,a,b,pass
+cohort n = train + calib + test,19385.0,19385.0,True
+manifest ECE = recomputed test ECE,0.0109,0.010850747517741068,True
+primary model present in the classifier table,1.0,1.0,True
+LOPO rows = presentations analysed,22.0,22.0,True
+grid rows = 6 classifiers x 6 variants,36.0,36.0,True
+grid tests = 30 comparisons,30.0,30.0,True
+no p-value reported as exactly zero,0.0,0.0,True
+every displayed p-value carries a non-zero formatted form,1.0,1.0,True
+formatted p-values present in the diagnostic table,1.0,1.0,True
+clustered grid re-tests the same 30 comparisons,30.0,30.0,True
+strict LOPO covers the same presentations,22.0,22.0,True
+no calibration date resolves both classes within a presentation,0.0,0.0,True
+every requirement is pinned,0.0,0.0,True

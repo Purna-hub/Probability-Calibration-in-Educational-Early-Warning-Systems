@@ -1,0 +1,10 @@
+{
+  "n": 22,
+  "median_ece": 0.0471,
+  "median_ece_primary": 0.0461,
+  "median_auc": 0.793,
+  "median_auc_primary": 0.7905,
+  "n_above_005": 10,
+  "n_above_010": 4,
+  "max_abs_shift": 0.025800000000000003
+}

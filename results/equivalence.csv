@@ -1,0 +1,6 @@
+Calibrator,dECE,90% CI (ECE),TOST p (ECE),ECE verdict,dBrier,90% CI (Brier),TOST p (Brier),Brier verdict,dLogLoss,Log-loss verdict
+Platt,+0.0147,"[+0.0061, +0.0215]",0.8411,inferior,+0.00146,"[+0.00073, +0.00220]",<1e-10,inferior,+0.0060,inferior
+Isotonic,+0.0078,"[-0.0019, +0.0164]",0.3448,inconclusive,+0.00049,"[-0.00026, +0.00124]",<1e-10,equivalent,+0.0010,equivalent
+Beta,+0.0038,"[-0.0015, +0.0084]",0.0209,equivalent,+0.00029,"[-0.00005, +0.00060]",<1e-10,equivalent,+0.0006,equivalent
+Temperature,+0.0001,"[-0.0022, +0.0022]",<1e-10,equivalent,+0.00004,"[-0.00007, +0.00015]",<1e-10,equivalent,-0.0001,equivalent
+Venn-Abers,+0.0053,"[-0.0028, +0.0129]",0.1592,inconclusive,+0.00025,"[-0.00040, +0.00089]",<1e-10,equivalent,+0.0008,equivalent

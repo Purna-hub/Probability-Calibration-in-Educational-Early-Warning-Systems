@@ -1,0 +1,26 @@
+Landmark,Calibrator,dECE,95% CI,Verdict
+Week 4,Platt,+0.0046,"[-0.0054, +0.0131]",no detectable change
+Week 4,Isotonic,+0.0053,"[-0.0076, +0.0162]",no detectable change
+Week 4,Beta,+0.0002,"[-0.0037, +0.0041]",no detectable change
+Week 4,Temperature,-0.0001,"[-0.0004, +0.0002]",no detectable change
+Week 4,Venn-Abers,+0.0056,"[-0.0054, +0.0155]",no detectable change
+Week 6,Platt,-0.0015,"[-0.0125, +0.0094]",no detectable change
+Week 6,Isotonic,-0.0013,"[-0.0138, +0.0100]",no detectable change
+Week 6,Beta,-0.0039,"[-0.0106, +0.0032]",no detectable change
+Week 6,Temperature,-0.0009,"[-0.0032, +0.0014]",no detectable change
+Week 6,Venn-Abers,-0.0002,"[-0.0098, +0.0095]",no detectable change
+Week 8,Platt,+0.0143,"[+0.0030, +0.0219]",degrades
+Week 8,Isotonic,+0.0078,"[-0.0035, +0.0182]",no detectable change
+Week 8,Beta,+0.0035,"[-0.0027, +0.0085]",no detectable change
+Week 8,Temperature,+0.0000,"[-0.0028, +0.0024]",no detectable change
+Week 8,Venn-Abers,+0.0052,"[-0.0042, +0.0141]",no detectable change
+Week 10,Platt,+0.0077,"[-0.0028, +0.0173]",no detectable change
+Week 10,Isotonic,-0.0018,"[-0.0117, +0.0085]",no detectable change
+Week 10,Beta,-0.0012,"[-0.0048, +0.0034]",no detectable change
+Week 10,Temperature,-0.0005,"[-0.0040, +0.0028]",no detectable change
+Week 10,Venn-Abers,+0.0000,"[-0.0082, +0.0098]",no detectable change
+Week 12,Platt,+0.0133,"[+0.0061, +0.0197]",degrades
+Week 12,Isotonic,+0.0003,"[-0.0068, +0.0075]",no detectable change
+Week 12,Beta,+0.0037,"[-0.0008, +0.0058]",no detectable change
+Week 12,Temperature,-0.0001,"[-0.0003, +0.0001]",no detectable change
+Week 12,Venn-Abers,+0.0027,"[-0.0046, +0.0103]",no detectable change

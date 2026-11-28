@@ -1,0 +1,38 @@
+==============================================================================
+SUMMARY OF REPORTED QUANTITIES
+==============================================================================
+Pre-specified primary model: HistGradientBoosting; banding probability: Uncalibrated
+
+[COHORT]
+  registrations 32,593 | Fail dropped 7,052
+  withdrew before landmark 6,063
+  cohort 19,385 (17,871 distinct students)
+  events 4,000 (20.63%)
+  engineered variables 35 -> design-matrix columns 66
+  train/calib/TEST 13,569/2,908/2,908; test events 600
+
+[CALIBRATION -- the central result]
+  Uncalibrated   Brier 0.1161  ECE 0.0109  REL 0.00015  logloss 0.3786  SpiegelhalterZ -0.41 (p=0.678)
+  Platt          Brier 0.1176  ECE 0.0309  REL 0.00121  logloss 0.3846  SpiegelhalterZ 1.0 (p=0.319)
+  Isotonic       Brier 0.1166  ECE 0.0201  REL 0.00099  logloss 0.3797  SpiegelhalterZ 1.26 (p=0.208)
+  Beta           Brier 0.1164  ECE 0.0182  REL 0.00041  logloss 0.3792  SpiegelhalterZ 0.71 (p=0.475)
+  Temperature    Brier 0.1162  ECE 0.0115  REL 0.00018  logloss 0.3785  SpiegelhalterZ 0.5 (p=0.616)
+  Venn-Abers     Brier 0.1164  ECE 0.0169  REL 0.00069  logloss 0.3794  SpiegelhalterZ -0.08 (p=0.938)
+
+  vs untreated: Platt          dECE +0.0146 [+0.0036, +0.0222]  -> degrades
+  vs untreated: Isotonic       dECE +0.0078 [-0.0036, +0.0179]  -> no detectable change
+  vs untreated: Beta           dECE +0.0037 [-0.0027, +0.0087]  -> no detectable change
+  vs untreated: Temperature    dECE +0.0001 [-0.0029, +0.0025]  -> no detectable change
+  vs untreated: Venn-Abers     dECE +0.0053 [-0.0040, +0.0139]  -> no detectable change
+
+[LANDMARK dECE] detectable improvements: 0 of 25 combinations
+[SPLIT SCHEMES]
+  registration   test n 2,908  AUC 0.818  ECE raw 0.0109  lowest: Uncalibrated
+  student        test n 3,877  AUC 0.811  ECE raw 0.0094  lowest: Beta
+  presentation   test n 3,922  AUC 0.72  ECE raw 0.0984  lowest: Temperature
+
+[OVERLAP AUDIT]
+  conventional AUC 0.925 vs landmark AUC 0.818 (difference +0.107)
+  already-withdrawn registrations scored by the conventional design: 6,156
+
+[SURVIVAL] C-index 0.768 [0.748, 0.786] | PH violated 9/64

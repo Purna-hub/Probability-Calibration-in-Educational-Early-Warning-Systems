@@ -1,0 +1,25 @@
+Probability,Capacity,Contacted,Withdrawals caught,PPV,Recall,Caught per 100 contacts,Lift vs random
+Uncalibrated,Top 5%,145,130,0.897,0.217,89.7,4.35x
+Uncalibrated,Top 10%,291,222,0.763,0.370,76.3,3.70x
+Uncalibrated,Top 15%,436,285,0.654,0.475,65.4,3.17x
+Uncalibrated,Top 20%,582,337,0.579,0.562,57.9,2.81x
+Platt,Top 5%,145,130,0.897,0.217,89.7,4.35x
+Platt,Top 10%,291,222,0.763,0.370,76.3,3.70x
+Platt,Top 15%,436,285,0.654,0.475,65.4,3.17x
+Platt,Top 20%,582,337,0.579,0.562,57.9,2.81x
+Isotonic,Top 5%,145,129,0.890,0.215,89.0,4.31x
+Isotonic,Top 10%,291,219,0.753,0.365,75.3,3.65x
+Isotonic,Top 15%,436,287,0.658,0.478,65.8,3.19x
+Isotonic,Top 20%,582,336,0.577,0.560,57.7,2.80x
+Beta,Top 5%,145,130,0.897,0.217,89.7,4.35x
+Beta,Top 10%,291,222,0.763,0.370,76.3,3.70x
+Beta,Top 15%,436,285,0.654,0.475,65.4,3.17x
+Beta,Top 20%,582,337,0.579,0.562,57.9,2.81x
+Temperature,Top 5%,145,130,0.897,0.217,89.7,4.35x
+Temperature,Top 10%,291,222,0.763,0.370,76.3,3.70x
+Temperature,Top 15%,436,285,0.654,0.475,65.4,3.17x
+Temperature,Top 20%,582,337,0.579,0.562,57.9,2.81x
+Venn-Abers,Top 5%,145,129,0.890,0.215,89.0,4.31x
+Venn-Abers,Top 10%,291,226,0.777,0.377,77.7,3.76x
+Venn-Abers,Top 15%,436,285,0.654,0.475,65.4,3.17x
+Venn-Abers,Top 20%,582,337,0.579,0.562,57.9,2.81x

@@ -1,0 +1,3 @@
+design,cohort,test_n,base,auc,brier,ece
+Conventional (window overlaps outcome),25541,3832,0.398,0.925,0.0938,0.015
+Landmark at week 8,19385,2908,0.2063,0.818,0.1161,0.0109

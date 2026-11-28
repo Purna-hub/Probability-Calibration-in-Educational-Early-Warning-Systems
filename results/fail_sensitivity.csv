@@ -1,0 +1,4 @@
+Definition,Cohort,Test n,Base rate,AUC,Brier,ECE Uncalibrated,ECE Platt,ECE Isotonic,ECE Beta,ECE Temperature,ECE Venn-Abers
+Primary (Fail excluded),19385,2908,20.6%,0.818,0.1161,0.0109,0.0309,0.0201,0.0182,0.0115,0.0169
+Fail = completer,26429,3965,15.1%,0.72,0.1169,0.0204,0.0254,0.0177,0.0198,0.0197,0.0175
+Fail = at-risk,19386,2908,20.6%,0.807,0.1172,0.0184,0.0261,0.019,0.0176,0.0161,0.0151

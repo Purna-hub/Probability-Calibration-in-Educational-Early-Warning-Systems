@@ -1,0 +1,3 @@
+Policy,Cohort n,Students,Events,Event rate,Undated retained,Test n,AUC,Brier,ECE,REL,REL % of binned Brier,Spiegelhalter Z,p,p (fmt),Calibration rejected
+Primary (exclude undated),19385,17871,4000,20.63%,0,2908,0.8179,0.1161,0.0109,0.00015,0.13,-0.41,0.6782,0.6782,No
+Alternative (retain undated),19478,17951,4093,21.01%,93,2922,0.8128,0.1153,0.0218,0.00073,0.61,-2.05,0.0401,0.0401,Yes
