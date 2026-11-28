@@ -14,7 +14,7 @@ authors:
     email: "T_adilakshmi@vce.ac.in"
     orcid: "https://orcid.org/0000-0002-8295-3029"
 license: MIT
-repository-code: "<<REPOSITORY URL>>"
+repository-code: "https://github.com/Purna-hub/Probability-Calibration-in-Educational-Early-Warning-Systems"
 keywords:
   - probability calibration
   - learning analytics
